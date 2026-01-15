@@ -1,0 +1,26 @@
+# Compiled C extension artifacts
+*.o
+*.so
+*.bundle
+*.dll
+tmp/
+
+# Gem build output
+*.gem
+pkg/
+
+# Bundler
+.bundle/
+vendor/bundle/
+Gemfile.lock
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# mkmf build log
+mkmf.log
